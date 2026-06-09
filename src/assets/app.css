@@ -1,0 +1,15 @@
+.no-hover row:hover { background: none; }
+.no-hover row:selected:hover { background: @theme_selected_bg_color; }
+
+.sheet-content {
+    background: @theme_base_color;
+    border-bottom: 1px solid shade(@theme_unfocused_border_color, 0.7);
+    border-radius: 0 0 8px 8px;
+    min-width: 300px;
+    max-width: 600px;
+}
+
+.sheet-darkener {
+    background: alpha(black, 0.25);
+    pointer-events: none;
+}

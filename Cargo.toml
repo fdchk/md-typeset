@@ -1,0 +1,18 @@
+[package]
+name = "md-typeset"
+version = "0.1.0"
+edition = "2021"
+description = "A GTK4 markdown editor with live WebKit preview, CSS theming, and folder workspace"
+license = "GPL-3.0-only"
+repository = "https://github.com/anomalyco/md-typeset"
+homepage = "https://github.com/anomalyco/md-typeset"
+keywords = ["markdown", "editor", "gtk4", "webkit", "preview"]
+
+[dependencies]
+gtk4 = { version = "0.10", features = ["v4_14"] }
+webkit6 = { version = "0.5", features = ["v2_50"] }
+pulldown-cmark = "0.13"
+sourceview5 = { version = "0.10", features = ["v5_12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
